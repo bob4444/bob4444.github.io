@@ -1,0 +1,12 @@
+﻿{
+  "keys": [
+    {
+      "kid": "https://bob4444.github.io/agent-profile.json#key-1",
+      "kty": "OKP",
+      "crv": "Ed25519",
+      "use": "sig",
+      "alg": "EdDSA",
+      "x": "JimAxJ9RkN8GEYvujbzrNAMkIrxHbNwya-6PCLrMcm4"
+    }
+  ]
+}
